@@ -1,0 +1,138 @@
+/* =========================
+   FOOTWORK AI DESIGN SYSTEM
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+html,
+body,
+[class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Hide Streamlit Branding */
+
+#MainMenu {
+    visibility: hidden;
+}
+
+header {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+/* App Background */
+
+.stApp {
+    background: #0F172A;
+    color: white;
+}
+
+/* Main Container */
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1250px;
+}
+
+/* Hero */
+
+.hero-title{
+    font-size:58px;
+    font-weight:800;
+    color:white;
+    margin-bottom:0;
+}
+
+.hero-subtitle{
+    font-size:22px;
+    color:#94A3B8;
+    margin-top:5px;
+}
+
+/* Cards */
+
+.metric-card{
+
+    background:#1E293B;
+
+    border-radius:18px;
+
+    padding:22px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.3s;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+}
+
+.metric-card:hover{
+
+    transform:translateY(-6px);
+
+    border:1px solid #2563EB;
+}
+
+/* Buttons */
+
+.stButton>button{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#2563EB,#7C3AED);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:700;
+}
+
+.stButton>button:hover{
+
+    transform:scale(1.02);
+
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+
+    background:#111827;
+
+}
+
+/* Success */
+
+.success-box{
+
+    background:#14532d;
+
+    padding:18px;
+
+    border-radius:15px;
+
+}
+
+/* Warning */
+
+.warning-box{
+
+    background:#78350f;
+
+    padding:18px;
+
+    border-radius:15px;
+
+}
